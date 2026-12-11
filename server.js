@@ -9,6 +9,7 @@ const app = express();
 // Middleware
 app.use(express.json());
 
+
 // Register user routes
 app.use('/api/users', userRoutes);
 
