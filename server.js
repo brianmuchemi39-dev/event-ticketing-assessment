@@ -3,6 +3,7 @@ import express from 'express';
 
 // Import user routes
 import userRoutes from './routes/userRoutes.js';
+import eventRoutes from './routes/eventRoutes.js';
 
 const app = express();
 
@@ -10,8 +11,8 @@ const app = express();
 app.use(express.json());
 
 
-// Register user routes
 app.use('/api/users', userRoutes);
+app.use('/api/events', eventRoutes);
 
 // Welcome route
 app.get('/', (req, res) => {
